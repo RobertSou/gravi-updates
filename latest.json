@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "notes": "",
+  "version": "1.1.0",
+  "notes": "Gravi 1.1.0: Node Organizer for tidy Fusion node graphs; a Settings page; a redesigned workspace with Add menu search and command search (Ctrl+K); groups in the Scene list; one joint across many bodies; right-click menu with rename, copy, paste and delete; Photoshop-style layer order; and a fix for a Resolve crash when tracing video nodes. Download it from your Gumroad library.",
   "downloadUrl": "https://app.gumroad.com/library",
-  "publishedAt": "2026-12-07"
+  "publishedAt": "2026-12-08"
 }
